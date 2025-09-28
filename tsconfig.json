@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    // --- Configuración de Entorno y Salida (Necesario para Node/Express) ---
+    "target": "es2020",                       /* Versión de JavaScript de salida. `es2020` o `esnext` está bien. */
+    "module": "commonjs",                     /* Sistema de módulos para Node.js. Mejor que `nodenext` para una configuración sencilla con Express. */
+    "lib": ["es2020"],                        /* Librerías estándar de JavaScript disponibles. */
+    "rootDir": "./src",                       /* Directorio donde están tus archivos fuente (ESENCIAL). */
+    "outDir": "./dist",                       /* Directorio donde se compilará el código JS (ESENCIAL para producción). */
+    "esModuleInterop": true,                  /* Permite importaciones de módulos CommonJS como si fueran ES6 (necesario para `import express from 'express'`). */
+    "forceConsistentCasingInFileNames": true, /* Asegura consistencia en los nombres de archivos. */
+    "types": ["node", "express"],             /* Incluye tipos globales para Node y Express (necesitas instalar `@types/node` y `@types/express`). */
+
+    // --- Strictness y Tipo (Recomendado) ---
+    "strict": true,                           /* Habilita todas las opciones estrictas de chequeo de tipos. */
+    "skipLibCheck": true,                     /* Omite la comprobación de tipos de archivos de declaración (acelera la compilación). */
+    
+    // --- Opciones Adicionales de Strictness (Excelentes para calidad de código) ---
+    "noImplicitReturns": true,                /* Advierte si una función que se espera que devuelva un valor, no lo hace. */
+    "noUnusedLocals": true,                   /* Advierte sobre variables locales no utilizadas. */
+    "noFallthroughCasesInSwitch": true,       /* Previene casos de `switch` sin `break`. */
+    
+    // --- Otras Opciones (Opcional, pero bueno para depuración y calidad) ---
+    "sourceMap": true,                        /* Genera archivos .map para facilitar la depuración del código TS original. */
+    "declaration": true,                      /* Genera archivos .d.ts para declarar tipos (útil si tu API es una librería). */
+  },
+  "include": ["src/**/*"]                     /* Especifica qué archivos deben ser incluidos en la compilación. */
+}
